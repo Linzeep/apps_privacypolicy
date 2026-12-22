@@ -110,7 +110,8 @@ We may update this Privacy Policy from time to time. Any changes will be reflect
 
 If you have questions or concerns about this Privacy Policy or how your data is handled, please contact us:
 
-- **PlanPad / Parkchive / General inquiries:** parkchiveapp@gmail.com
+- **PlanPad / General inquiries:** parkchiveapp@gmail.com
+- **Parkchive:** [contact form](https://getparkchive.netlify.app/support/#contact)
 - **App Store support pages:** available on each app's App Store listing
 
 ---
@@ -169,35 +170,30 @@ Your trip data is only shared when you explicitly choose to:
 
 ## Parkchive
 
-*National park stamp collection and visit tracking*
+*National park stamp collection and visit tracking. Updated December 2026.*
 
-### Data Collected
+For Parkchive, this section replaces anything above that differs from it.
 
-Parkchive stores information related to your national park visits:
+### Data collected
 
-- **Location data** — Used on-device to determine your proximity to national parks, battlefields, memorials, and historic sites. Location data is not transmitted to our servers.
-- **Stamp and visit data** — Records of stamps you collect, including park names, dates, photos, and notes. Stored locally and optionally synced via iCloud.
-- **Photos** — Images attached to stamp memories, stored locally and optionally synced via iCloud.
-- **Onboarding preferences** — Your experience level, preferred activities, and goals, stored locally to personalize your experience.
-- **Purchase information** — In-app purchases are processed entirely by Apple through the App Store. We do not collect or store any payment information.
+- **Location** — Used on your device to find nearby parks and to check you are at a site when you collect a stamp. It is not sent to us.
+- **Stamps, visits, photos, and notes** — Stored on your device and, if iCloud is on, in your private iCloud storage. We cannot access them.
+- **Purchases** — Apple takes payment; we never see card details. RevenueCat receives your purchase history, a random app user ID, and basic device information to unlock what you bought.
+- **Usage statistics** — TelemetryDeck receives events such as app launches, device model, system and app version, and a scrambled identifier. These are not linked to your name or contact details.
+- **Park information** — Park data, alerts, and weather are downloaded from Amazon Web Services, Google Cloud, and the U.S. National Weather Service. Requests are about a park, not about where you are. Those servers can see your IP address, as with any internet request.
+- **Messages you send** — The website contact form collects your name, email address, topic, message, and optional device name, and is stored by Netlify, our web host. We use it only to answer you.
 
-### Third-Party Services
+Parkchive sends no push or local notifications.
 
-- **Apple CloudKit / iCloud** — Syncs your stamp collection, visit history, and memory photos across your devices.
-- **RevenueCat** — Manages in-app subscriptions. RevenueCat processes anonymous transaction data. See their [privacy policy](https://www.revenuecat.com/privacy).
-- **TelemetryDeck** — Privacy-friendly, anonymous analytics (see Section 2.3).
+### Your choices and rights
 
-### Your Rights
-
-- Delete any stamp or memory from within the app at any time.
-- Disable location services for the app in your device's Settings.
-- Disable iCloud sync in your device's Settings.
-- Deleting the app removes all locally stored data.
-- iCloud data can be managed through your Apple ID settings.
+- Delete stamps, photos, or notes in the app. Deleting the app removes what is stored on that device; manage iCloud copies in your Apple Account settings.
+- Turn location or iCloud off for Parkchive in your device's Settings.
+- Ask what we hold about you, or to have it corrected, deleted, or sent to you. Depending on where you live, these are legal rights.
 
 ### Contact
 
-For Parkchive-specific questions: parkchiveapp@gmail.com
+For Parkchive questions or requests, use the [contact form](https://getparkchive.netlify.app/support/#contact).
 
 ---
 
